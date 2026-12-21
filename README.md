@@ -1,3 +1,4 @@
+ HEAD
 # Le Mans Autoworks Uganda — website (version 2)
 
 *Driven by precision. Powered by passion.*
@@ -66,3 +67,5 @@ The 3D wheel source is `src/wheel3d.js`. It is bundled into `assets/js/wheel3d.j
 Photos are hot-linked from Unsplash (`images.unsplash.com`) under the Unsplash License, which allows free commercial use without attribution. The photo IDs are in `src/data.py`. If a photo ever stops loading, the site automatically shows a local workshop still instead. For best speed and reliability, download the photos you keep and store them in `assets/images/`.
 
 Car brand logos are trademarks of their owners. They are shown only to say which makes the workshop services.
+# lemans-autoworks
+origin/main
