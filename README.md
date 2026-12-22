@@ -66,3 +66,29 @@ The 3D wheel source is `src/wheel3d.js`. It is bundled into `assets/js/wheel3d.j
 Photos are hot-linked from Unsplash (`images.unsplash.com`) under the Unsplash License, which allows free commercial use without attribution. The photo IDs are in `src/data.py`. If a photo ever stops loading, the site automatically shows a local workshop still instead. For best speed and reliability, download the photos you keep and store them in `assets/images/`.
 
 Car brand logos are trademarks of their owners. They are shown only to say which makes the workshop services.
+
+## Website Screenshots
+
+### Home Page
+![Le Mans Autoworks Home](screenshots/home.png)
+
+### About Us
+![About Us](screenshots/about.png)
+
+### Corporate Fleets
+![Corporate Fleets](screenshots/corporate-fleets.png)
+
+### Our Facility
+![Our Facility](screenshots/facility.png)
+
+### Meet the Team
+![Our Team](screenshots/team.png)
+
+### Customer Reviews
+![Customer Reviews](screenshots/reviews.png)
+
+### Contact Page
+![Contact Page](screenshots/contact.png)
+
+### Mobile View
+![Mobile Contact Page](screenshots/contact-mobile.png)
