@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-=======
- HEAD
->>>>>>> origin/main
+
 # Le Mans Autoworks Uganda — website (version 2)
 
 *Driven by precision. Powered by passion.*
@@ -99,5 +96,4 @@ Car brand logos are trademarks of their owners. They are shown only to say which
 ![Mobile Contact Page](screenshots/contact-mobile.png)
 =======
 # lemans-autoworks
-origin/main
->>>>>>> origin/main
+
